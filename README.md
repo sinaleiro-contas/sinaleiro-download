@@ -18,8 +18,6 @@
 
 ---
 
-> **O Semáforo Finanças agora se chama Sinaleiro.** Se você usa o app antigo, ele mesmo avisa e instala o Sinaleiro. Depois, abra o Sinaleiro, entre com a mesma conta (os seus dados continuam lá) e desinstale o Semáforo Finanças.
-
 O **Sinaleiro** é um app de finanças pessoais que funciona como uma planilha mensal: você registra o que entra e o que sai, e a cor do mês mostra se as suas contas estão em dia.
 
 Sem integração com banco: você lança tudo manualmente e o app nunca pede senha de banco.
@@ -37,18 +35,27 @@ Sem integração com banco: você lança tudo manualmente e o app nunca pede sen
 ## O que o app faz
 
 - **Receitas, despesas, cartão e investimentos**, com compras parceladas e fatura no mês seguinte
+- **Vencimento das contas e da fatura**, com a data na lista ("Vence 10/12") e **lembrete por notificação** no dia ou alguns dias antes
+- **Tela da fatura** com as compras e os adiantamentos que formam o valor
 - **Cor do mês** (verde, amarelo ou vermelho) com metas que você pode ajustar e a dica do que falta para o verde
 - **Aba Início** com o resumo e os gráficos do mês atual
 - **Visão anual** e histórico de qualquer mês
 - **Gráficos** de entradas e saídas do ano e de despesas por categoria do mês
-- **Relatório em PDF** por mês, ano ou período, com os gráficos
 - **Arrastar para marcar como paga ou excluir**, com opção de desfazer
 - **Copiar lançamentos do mês anterior**, para não digitar tudo de novo
-- **Temas claro, escuro, noturno e preto (AMOLED)**, com 8 cores de destaque
+- **Temas sistema, claro e escuro**
 - **Bloqueio com digital ou senha do celular**, se você quiser
 - **Funciona offline**: o que você lança sem internet sincroniza quando a conexão volta
 - **Atualização dentro do app**: o app avisa da versão nova, baixa e abre a instalação
 - **Login com Google ou e-mail**: os dados ficam salvos na sua conta e aparecem em outro celular
+
+### Sinaleiro Plus
+
+- **Relatório em PDF** por mês, ano ou período, com os gráficos
+- **Pôr na agenda**: o vencimento vai para a agenda do celular (Google Agenda, por exemplo)
+- **Modo noturno, preto (AMOLED) e mais 7 cores de destaque** (além do azul)
+
+Durante o beta, o Plus está liberado para todos.
 
 ## Como instalar
 
@@ -88,7 +95,7 @@ O Sinaleiro é gratuito para uso pessoal. Os arquivos de instalação não podem
 
 ## Contato
 
-Dúvidas, problemas para instalar ou sugestões: **[semaforofinancas@gmail.com](mailto:semaforofinancas@gmail.com)**
+Dúvidas, problemas para instalar ou sugestões: **[sinaleiro.contas@gmail.com](mailto:sinaleiro.contas@gmail.com)**
 
 ---
 
