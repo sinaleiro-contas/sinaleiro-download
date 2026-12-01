@@ -64,34 +64,21 @@ Durante o beta, o Plus está liberado para todos.
 3. Se o celular pedir, permita instalar apps desta origem.
 4. Toque em **Instalar**. Se o Play Protect avisar, toque em **Mais detalhes** → **Instalar mesmo assim**. O aviso aparece porque o app não vem da Play Store.
 
-**Para atualizar:** quando houver versão nova, o app avisa ao abrir. Toque em **Atualizar**: o app baixa a versão nova e abre a instalação do Android. Na primeira vez, o Android pede para permitir que o Sinaleiro instale apps. Os seus dados continuam na sua conta. Na versão 1.4.0 ou anterior, baixe pela página e instale por cima, sem desinstalar.
+**Para atualizar:** quando houver versão nova, o app avisa ao abrir. Toque em **Atualizar**: o app baixa a versão nova e abre a instalação do Android. Na primeira vez, o Android pede para permitir que o Sinaleiro instale apps. Os seus dados continuam na sua conta.
 
 **Requisitos:** Android 7 ou mais novo, processador de 64 bits e serviços do Google (Play Store).
 
-## Segurança
-
-Baixe o Sinaleiro somente pela [página oficial](https://sinaleiro-contas.web.app/baixar) ou pelas [releases deste repositório](https://github.com/sinaleiro-contas/sinaleiro-download/releases).
-
-Todas as versões são assinadas com o mesmo certificado. Para conferir, use o `apksigner` do Android SDK:
-
-```bash
-apksigner verify --print-certs sinaleiro.apk
-```
-
-O resultado precisa mostrar este SHA-256:
-
-```
-92:ED:4D:C8:91:C1:2B:1A:B6:F8:9E:0E:E7:DA:34:9B:09:84:FC:CA:7E:AA:11:5D:23:A6:0E:B0:A1:46:E3:BB
-```
+Baixe só pela [página oficial](https://sinaleiro-contas.web.app/baixar) ou pelas [releases deste repositório](https://github.com/sinaleiro-contas/sinaleiro-download/releases). Para conferir a assinatura do arquivo, veja [SEGURANCA.md](SEGURANCA.md).
 
 ## Privacidade
 
 - Cada pessoa acessa só os próprios dados.
 - Você pode excluir a conta e todos os dados pelo próprio app, ou seguindo [estas instruções](https://sinaleiro-contas.web.app/excluir-conta).
+- Política completa: [sinaleiro-contas.web.app/privacidade](https://sinaleiro-contas.web.app/privacidade).
 
 ## Licença
 
-O Sinaleiro é gratuito para uso pessoal. Os arquivos de instalação não podem ser redistribuídos em outros sites ou lojas, nem modificados. Veja os termos completos em [LICENSE](LICENSE).
+Gratuito para uso pessoal; os arquivos de instalação não podem ser redistribuídos nem modificados. Termos completos em [LICENSE](LICENSE).
 
 ## Contato
 
