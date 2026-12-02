@@ -22,7 +22,7 @@ O **Sinaleiro** é um app de finanças pessoais que funciona como uma planilha m
 
 Sem integração com banco: você lança tudo manualmente e o app nunca pede senha de banco.
 
-> **Versão beta:** o app está em testes com um grupo pequeno. Se encontrar algum erro, conte pelo próprio app, em **Ajustes → Enviar sugestão**.
+Encontrou algum erro ou tem uma ideia? Conte pelo próprio app, em **Ajustes → Enviar sugestão**.
 
 <p align="center">
   <img src="como-funciona.png" alt="Verde: bateu as metas. Amarelo: não bateu as metas, mas não ficou no negativo. Vermelho: saiu mais dinheiro do que entrou." width="100%" />
@@ -55,7 +55,7 @@ Sem integração com banco: você lança tudo manualmente e o app nunca pede sen
 - **Pôr na agenda**: o vencimento vai para a agenda do celular (Google Agenda, por exemplo)
 - **Modo noturno, preto (AMOLED) e mais 7 cores de destaque** (além do azul)
 
-Durante o beta, o Plus está liberado para todos.
+Por enquanto, o Plus está liberado para todos.
 
 ## Como instalar
 
