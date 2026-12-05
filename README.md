@@ -49,6 +49,8 @@ Encontrou algum erro ou tem uma ideia? Conte pelo próprio app, em **Ajustes →
 - **Atualização dentro do app**: o app avisa da versão nova, baixa e abre a instalação
 - **Login com Google ou e-mail**: os dados ficam salvos na sua conta e aparecem em outro celular
 
+<!-- Plus oculto (PLUS_VISIBLE = false no app). Volta junto com o Plus.
+
 ### Sinaleiro Plus
 
 - **Relatório em PDF** por mês, ano ou período, com os gráficos
@@ -56,6 +58,8 @@ Encontrou algum erro ou tem uma ideia? Conte pelo próprio app, em **Ajustes →
 - **Modo noturno, preto (AMOLED) e mais 7 cores de destaque** (além do azul)
 
 Por enquanto, o Plus está liberado para todos.
+
+-->
 
 ## Como instalar
 
