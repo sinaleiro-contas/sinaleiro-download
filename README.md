@@ -36,14 +36,17 @@ Encontrou algum erro ou tem uma ideia? Conte pelo próprio app, em **Ajustes →
 
 - **Receitas, despesas, cartão e investimentos**, com compras parceladas e fatura no mês seguinte
 - **Vencimento das contas e da fatura**, com a data na lista ("Vence 10/12") e **lembrete por notificação** no dia ou alguns dias antes
+- **Pôr na agenda**: o vencimento vai para a agenda do celular (Google Agenda, por exemplo)
 - **Tela da fatura** com as compras e os adiantamentos que formam o valor
+- **Antecipar parcelas do cartão**, com o desconto que o banco der
 - **Cor do mês** (verde, amarelo ou vermelho) com metas que você pode ajustar e a dica do que falta para o verde
 - **Aba Início** com o resumo e os gráficos do mês atual
 - **Visão anual** e histórico de qualquer mês
 - **Gráficos** de entradas e saídas do ano e de despesas por categoria do mês
+- **Relatório em PDF** por mês, ano ou período, com os gráficos
 - **Arrastar para marcar como paga ou excluir**, com opção de desfazer
 - **Copiar lançamentos do mês anterior**, para não digitar tudo de novo
-- **Temas sistema, claro e escuro**
+- **Temas sistema, claro, escuro, noturno e preto (AMOLED)**, com 8 cores de destaque e tamanho do texto ajustável
 - **Bloqueio com digital ou senha do celular**, se você quiser
 - **Funciona offline**: o que você lança sem internet sincroniza quando a conexão volta
 - **Atualização dentro do app**: o app avisa da versão nova, baixa e abre a instalação
